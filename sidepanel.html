@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Implicitor</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="header">Implicitor</h1>
+    
+    <div class="api-key-section" id="apiKeySection">
+      <div class="api-key-header" id="apiKeyHeader">
+        <span class="api-key-title">🔑 Clé API Claude</span>
+        <button class="toggle-btn" id="toggleApiKey">▼</button>
+      </div>
+      <div class="api-key-content" id="apiKeyContent">
+        <label for="apiKey">Clé API Claude :</label>
+        <input type="password" id="apiKey" placeholder="Entrez votre clé API Anthropic">
+        <button id="saveApiKey">Sauvegarder</button>
+        <p class="api-info">Votre clé API est stockée localement et en sécurité.</p>
+      </div>
+    </div>
+    
+    <div class="color-selector">
+      <label>Choisir une couleur de fluo :</label>
+      <div class="color-circles">
+        <div class="color-circle" data-color="#FFFF99" style="background-color: #FFFF99;" title="Jaune clair"></div>
+        <div class="color-circle" data-color="#FFD699" style="background-color: #FFD699;" title="Orange clair"></div>
+        <div class="color-circle" data-color="#99FF99" style="background-color: #99FF99;" title="Vert clair"></div>
+        <div class="color-circle" data-color="#FFB3D9" style="background-color: #FFB3D9;" title="Rose clair"></div>
+        <div class="color-circle" data-color="#D3D3D3" style="background-color: #D3D3D3;" title="Gris clair"></div>
+        <div class="color-circle" data-color="#E6B3FF" style="background-color: #E6B3FF;" title="Mauve clair"></div>
+      </div>
+    </div>
+
+    <div class="instructions">
+      <p>Sélectionnez du texte sur la page pour le fluorer avec la couleur choisie.</p>
+    </div>
+
+    <div class="action-buttons">
+      <button id="simplificatorBtn" class="action-btn">
+        <span class="btn-title">Simplificator</span>
+        <span class="btn-description">Simplifier le texte</span>
+      </button>
+      
+      <button id="interrogatorBtn" class="action-btn">
+        <span class="btn-title">Interrogator</span>
+        <span class="btn-description">Générer questions</span>
+      </button>
+      
+      <button id="contractorBtn" class="action-btn">
+        <span class="btn-title">Contractor</span>
+        <span class="btn-description">Créer document</span>
+      </button>
+    </div>
+
+    <div id="resultContainer" class="result-container hidden">
+      <div id="resultContent"></div>
+    </div>
+
+    <div id="loadingIndicator" class="loading hidden">
+      <div class="spinner"></div>
+      <p>Traitement en cours...</p>
+    </div>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
